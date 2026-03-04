@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LABINEX</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+header{
+background:#111;
+color:white;
+padding:15px;
+}
+
+nav button{
+margin:5px;
+padding:8px 15px;
+border:none;
+background:#444;
+color:white;
+cursor:pointer;
+border-radius:5px;
+}
+
+nav button:hover{
+background:#c49b3d;
+}
+
+.section{
+display:none;
+padding:20px;
+}
+
+.active{
+display:block;
+}
+
+.products{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+width:220px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.order{
+background:#fff3e0;
+padding:20px;
+margin-top:20px;
+border-radius:10px;
+}
+
+input, textarea{
+width:90%;
+padding:8px;
+margin:5px;
+}
+
+footer{
+background:#111;
+color:white;
+padding:15px;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🔥 LABINEX OFFICIAL STORE 🔥</h1>
+<nav>
+<button onclick="showSection('chocolate')">Chocolate</button>
+<button onclick="showSection('topup')">Top Up</button>
+<button onclick="showSection('perfume')">Perfume</button>
+<button onclick="showSection('premium')">Premium Apps</button>
+</nav>
+</header>
+
+<!-- Chocolate -->
+<div id="chocolate" class="section active">
+<h2>🍫 Foreign Chocolate</h2>
+<div class="products">
+<div class="card"><h3>Ferrero Rocher</h3><p>650৳</p></div>
+<div class="card"><h3>Lindt Bar</h3><p>720৳</p></div>
+<div class="card"><h3>Snickers Box</h3><p>480৳</p></div>
+</div>
+</div>
+
+<!-- Top Up -->
+<div id="topup" class="section">
+<h2>🎮 Free Fire Top Up</h2>
+<div class="products">
+<div class="card"><h3>100 Diamond</h3><p>110৳</p></div>
+<div class="card"><h3>310 Diamond</h3><p>320৳</p></div>
+</div>
+
+<h2>📱 Social Media Boost</h2>
+<div class="products">
+<div class="card"><h3>TikTok 1K Followers</h3><p>350৳</p></div>
+<div class="card"><h3>Facebook 1K Likes</h3><p>300৳</p></div>
+<div class="card"><h3>Instagram 1K Followers</h3><p>400৳</p></div>
+</div>
+</div>
+
+<!-- Perfume -->
+<div id="perfume" class="section">
+<h2>🌸 Perfume & Ator</h2>
+<div class="products">
+<div class="card"><h3>Arabian Oud</h3><p>1500৳</p></div>
+<div class="card"><h3>Royal Ator</h3><p>900৳</p></div>
+<div class="card"><h3>Dubai Spray</h3><p>2200৳</p></div>
+</div>
+</div>
+
+<!-- Premium Apps -->
+<div id="premium" class="section">
+<h2>👑 Premium Apps</h2>
+<div class="products">
+<div class="card"><h3>YouTube Premium</h3><p>180৳</p></div>
+<div class="card"><h3>Netflix Premium</h3><p>350৳</p></div>
+<div class="card"><h3>Spotify Premium</h3><p>120৳</p></div>
+</div>
+</div>
+
+<!-- Order Form -->
+<div class="order">
+<h2>📝 Place Your Order</h2>
+<input type="text" placeholder="আপনার নাম">
+<input type="text" placeholder="মোবাইল নাম্বার">
+<textarea placeholder="সম্পূর্ণ ঠিকানা লিখুন"></textarea>
+<textarea placeholder="Order Note লিখুন"></textarea>
+<br>
+<button onclick="alert('Order Received! Payment করার পর Screenshot পাঠান।')">Confirm Order</button>
+</div>
+
+<footer>
+<h3>💳 Payment Number: 01328732893</h3>
+<p>bKash / Nagad</p>
+<p>Order করার সময় Address + Note দিবেন</p>
+</footer>
+
+<script>
+function showSection(id){
+document.querySelectorAll('.section').forEach(sec=>sec.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
